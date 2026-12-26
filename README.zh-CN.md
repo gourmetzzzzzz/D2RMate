@@ -1,6 +1,115 @@
-[English](README.md#english) · **[下载 Windows 安装包](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe)** · [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe) · [v1.0.26-beta](https://github.com/gourmetzzzzzz/D2RMate/releases/tag/v1.0.26-beta)
+[English](#english) · [简体中文](#简体中文)　｜　**[Download for Windows](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe)** · [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe) · [v1.0.26-beta](https://github.com/gourmetzzzzzz/D2RMate/releases/tag/v1.0.26-beta)
 
 <p align="center"><img width="360" src="docs/assets/banner.png" alt="D2RMate"></p>
+
+# English
+
+**D2RMate is a free run counter for Diablo II: Resurrected.** It times each game, splits town from farming, and tracks Herald spawns by tier.
+
+A dozen Andy runs in, I’d start wondering where the time went. Bad Catacombs layouts? Too long at the stash? I wrote D2RMate to find out without hitting a hotkey every game.
+
+[First run](#your-first-run) · [Career titles](#career-titles) · [Two accounts](#two-accounts) · [Troubleshooting](#troubleshooting)
+
+## Your first run
+
+1. [Download the installer](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe) and run it. You’ll need 64-bit Windows 10 or 11 and Microsoft Edge WebView2.
+2. Playing one account? Choose **Set up later** if prompted. On the Dashboard, click **Start counter** and launch D2R as usual.
+3. Press `Tab` if the area name is missing from the top right. Leave the game, then open **Run history**.
+
+![Start counter below the account cards, with the compact overlay shown below the Dashboard](docs/assets/hero-en.png)
+
+<details>
+<summary>Optional · Verify the installer with SHA-256</summary>
+
+Save [SHA256SUMS.txt](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26-beta/SHA256SUMS.txt) next to `D2RMate-1.0.26-beta-x64-Setup.exe`. Open PowerShell in that folder and run the following. If the check fails, download both files again before installing.
+
+```powershell
+$file = 'D2RMate-1.0.26-beta-x64-Setup.exe'
+$actual = (Get-FileHash -LiteralPath $file -Algorithm SHA256 -ErrorAction Stop).Hash
+$expected = (Get-Content -LiteralPath 'SHA256SUMS.txt' -Raw -ErrorAction Stop).Trim()
+if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
+'SHA-256 OK'
+```
+
+</details>
+
+## Run times and Heralds
+
+This session came to **32 runs and 37 Herald spawns**, seven of them 5★. **Track Heralds** counts spawn notices in chat. Each game starts at 1★. The counter goes by spawn order and checks the name above the health bar when it can. A Herald you leave alive still counts.
+
+![Herald distribution, area splits for run 32 and an earlier run under the 8PP filter](docs/assets/herald-stats-en.png)
+
+- **Run 32 took 2:28.** I spent 17 seconds in the River of Flame, 2:07 in Chaos and 4 seconds in town. Town-only games under 15 seconds stay on record but don’t affect your average.
+- **Run 10 peaked at 8PP.** The highest player count outside town sticks even if someone leaves early. Joined late? Click the PP badge to correct the count.
+
+## Career titles
+
+Some nights Andy drops nothing worth keeping. I figured my character might as well earn **Andy Hunter** for all those trips through the Catacombs.
+
+That’s why I added **Career**. It keeps each character’s runs, splits and Herald totals across session resets. Titles are just for fun. They only appear in D2RMate and never change your game saves or stats.
+
+![The gold title on a level 96 Assassin, plus the compact bar, text layout and status dot](docs/assets/overlay-toggle-en.png)
+
+Look at the gold line on the left. The Assassin’s level puts her at **T4** for her class. She spent 59% of her field time in Chaos, often while Terrorized. That earned her **Terrorized · Chaos Sweeper**, the second tier (**S2**) for that route.
+
+You start earning title XP after **15 seconds of active farming in a Hell game**. Peak PP adds a bonus. Normal, Nightmare and runs with unconfirmed difficulty still count toward your stats.
+
+## Overlay and reports
+
+Click the dot to shrink the full panel, compact bar or text layout to **28 × 28 pixels**. Click again to restore it. For OBS, drag fields into place under **Overlay → Text only**.
+
+In **Run history**, choose a tab before clicking **Save JPG**.
+
+- **Current** shows your last five runs since the last reset.
+- **Career** covers one character’s total time and top five areas.
+- **All characters** ranks your roster by runs, excluding the secondary timer.
+
+Reports start anonymous. You can add class and level or your character name. Check before sharing, as the app remembers your choice. **Export CSV** saves the individual runs still on disk. Both exports work with the counter closed.
+
+## Two accounts
+
+I leave my BO Barb in town and track the character doing the farming. Both accounts can share one Windows desktop and a single D2R installation.
+
+**First setup.** Make sure Battle.net can find D2R. On an empty Dashboard, click **Setup**. Select the folder containing `D2R.exe` and `Diablo II Resurrected Launcher.exe`, enter two different Battle.net emails, then click **Save accounts**.
+
+**Already have an account card?** Enable **Settings → Window Tags → Same-desktop launch** and save. Under **Accounts → Add Battle.net account**, enter the second email and choose the same folder. Use **Note Only** to label the windows “Main” and “Alt”.
+
+![Same-desktop launch enabled with automatic window names set to Note Only](docs/assets/settings-privacy-en.png)
+
+1. Select each card in turn and click **Bnet Client Only**. Sign in and choose **Keep me logged in** in the official Battle.net window.
+2. Select your main and click **Launch Game**. Leave it at character select. Select your alt and click **Launch Game** again.
+3. Select your main again. Under **Run counter**, choose **Primary only** and click **Start counter**. If it’s already running, click **Link counter**.
+
+D2RMate reuses a matching Battle.net client. Switching accounts may restart it or require verification. Complete that in Battle.net, then click **Launch Game** again if needed.
+
+<details>
+<summary>Save a launch order in P1, P2 or P3</summary>
+
+Click the pencil beside P1. Select the accounts in order, check **Selected Queue** and click **Save & Apply**. Next time, press play on P1 and follow the prompts.
+
+If a game is running, cancel and save first. **Auto-Clean & Continue** can close active clients.
+
+</details>
+
+## Troubleshooting
+
+- **Window and language.** Keep at least **1280 × 720** of game content visible. Minimizing pauses recognition. Menus and game OCR support English, Simplified Chinese and Traditional Chinese. D2RMate works with the stock UI and common UI or font mods. It leaves your mod files alone.
+- **Exit.** The close button in the top-right corner sends the app to the system tray by default. Right-click the tray icon and select **Quit D2RMate** to save and close both apps.
+- **Wrong count?** If you ran 8 games and saw 7 or 9, tell me the time, window size and whether you took a portal or remade the game. [GitHub Issues](https://github.com/gourmetzzzzzz/D2RMate/issues) · [Gitee Issues for mainland China](https://gitee.com/gourmetZ/D2RMate/issues)
+
+**Run history → Export diagnostics** saves a local archive while the counter is running. It redacts known paths and email addresses. Check the image crops for names or chat before attaching it.
+
+The counter uses visible game text and Windows connection status. It reads no game memory, injects no DLLs and installs no global hooks. Your records stay local. The launcher doesn’t broadcast inputs or play your character. I can’t guarantee account safety. [Privacy and safety](PRIVACY_AND_SAFETY.md)
+
+## Buy me a coffee
+
+Everything’s free. If an HR finally drops and you feel like buying me a coffee, I’ll count it as a Full Rejuv. Good luck on the next run!
+
+[Ko-fi](https://ko-fi.com/d2rmate) · [Afdian](https://ifdian.net/a/D2RMate) · [Changelog](CHANGELOG.md)
+
+An independent player project, unaffiliated with Blizzard.
+
+---
 
 <div lang="zh-CN">
 
