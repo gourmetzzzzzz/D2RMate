@@ -1,0 +1,68 @@
+name: Bug report / 问题反馈
+description: Report a reproducible issue without sharing personal details. 提交可复现的问题，请勿附带隐私信息。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Attachments are public. Check every image and diagnostic file before attaching it. Never include passwords, account IDs, character names, private paths, chats or saves.
+        附件公开可见。上传诊断包或截图前请检查内容，移除密码、账号标识、角色名、私人路径、聊天及存档。
+  - type: input
+    id: version
+    attributes:
+      label: D2RMate version / 软件版本
+      placeholder: 1.0.26-beta
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version / 系统版本
+      options:
+        - Windows 11
+        - Windows 10
+        - Other / 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Game language / 游戏语言
+      options:
+        - 繁體中文
+        - 简体中文
+        - English
+        - Other / 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Third-party UI or font mod (optional) / 是否使用了第三方界面或字体 Mod（选填）
+      options:
+        - Yes / 是
+        - No / 否
+        - Unsure / 不确定
+    validations:
+      required: false
+  - type: input
+    id: resolution
+    attributes:
+      label: Game client resolution and display scaling / 游戏客户区分辨率和缩放
+      placeholder: "1758 × 903, 125%"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, expected result and actual result / 操作步骤、预期和实际结果
+      description: Include game mode and window type. 请注明线上或离线及窗口模式。
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check / 隐私确认
+      options:
+        - label: I removed private information from the report and any attachments. 我已检查正文与附件并移除个人敏感信息。
+          required: true

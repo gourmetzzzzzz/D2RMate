@@ -1,0 +1,30 @@
+name: Feature request / 功能建议
+description: Suggest a passive improvement. 仅接受纯被动方案。
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Passive features only. No game memory reading, code injection, global hooks or automated gameplay.
+        仅接受纯被动方案。不读游戏内存，不注入，不挂全局钩子，不自动操作游戏。
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to improve? / 想解决什么问题？
+      description: Describe the situation without personal information. 请勿填写个人信息。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior / 希望的使用方式
+      description: Which visible cues or existing statistics would help? 可以利用哪些画面线索或已有统计？
+    validations:
+      required: true
+  - type: checkboxes
+    id: passive
+    attributes:
+      label: Scope / 方案边界
+      options:
+        - label: This suggestion stays passive. 我的建议符合纯被动要求。
+          required: true
