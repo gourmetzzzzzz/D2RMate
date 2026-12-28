@@ -1,5 +1,19 @@
 # 更新记录 · Changelog
 
+## v1.0.26.1-beta
+
+- 修复原版和常见界面、字体 Mod 下的地图与难度识别。难度行读到一次，本局就会记住。没显示时保留为未知。
+- 在火焰之河看见熔岩、打开背包或短暂看不清技能栏时，场记不再轻易误判为回到选角页。
+- 英文原版的职业、地图名和线上／离线标签能识别带十字的 O。角色名和房间名不会自动补字。
+- 使者播报和血条会互相核对。没有星号也能计数，星级看不清就列为「未分级」。同一条播报只计一次。
+
+### English
+
+- Fixed area and difficulty detection on the stock client and with common UI and font mods. A single clear reading now holds for the game. A missing difficulty stays unknown.
+- Lava in the River of Flame, an open inventory or a brief gap in the skill bar no longer looks like a trip back to character select.
+- The English client’s crossed O now works in class names, areas and the Online and Offline tabs. Character and game names are left as read.
+- Herald tracking checks chat and health bars together. A spawn can count without a star. Unclear ranks appear as Ungraded, and a lingering notice counts once.
+
 ## v1.0.26-beta
 
 - 主程序和场记统一使用 D2RMate 名称。退出旧主程序和场记后，使用同一 Windows 账号覆盖安装，原有数据会保留。识别与分场规则不变。

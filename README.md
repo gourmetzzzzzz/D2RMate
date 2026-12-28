@@ -1,4 +1,4 @@
-[English](#english) · [简体中文](#简体中文)　｜　**[Download for Windows](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe)** · [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe) · [v1.0.26-beta](https://github.com/gourmetzzzzzz/D2RMate/releases/tag/v1.0.26-beta)
+[English](#english) · [简体中文](#简体中文)　｜　**[Download for Windows](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.1-beta/D2RMate-1.0.26.1-beta-x64-Setup.exe)** · [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.26.1-beta/D2RMate-1.0.26.1-beta-x64-Setup.exe) · [v1.0.26.1-beta](https://github.com/gourmetzzzzzz/D2RMate/releases/tag/v1.0.26.1-beta)
 
 <p align="center"><img width="360" src="docs/assets/banner.png" alt="D2RMate"></p>
 
@@ -12,7 +12,7 @@ A dozen Andy runs in, I’d start wondering where the time went. Bad Catacombs l
 
 ## Your first run
 
-1. [Download the installer](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe) and run it. You’ll need 64-bit Windows 10 or 11 and Microsoft Edge WebView2.
+1. [Download the installer](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.1-beta/D2RMate-1.0.26.1-beta-x64-Setup.exe) and run it. You’ll need 64-bit Windows 10 or 11 and Microsoft Edge WebView2.
 2. Playing one account? Choose **Set up later** if prompted. On the Dashboard, click **Start counter** and launch D2R as usual.
 3. Press `Tab` if the area name is missing from the top right. Leave the game, then open **Run history**.
 
@@ -21,10 +21,10 @@ A dozen Andy runs in, I’d start wondering where the time went. Bad Catacombs l
 <details>
 <summary>Optional · Verify the installer with SHA-256</summary>
 
-Save [SHA256SUMS.txt](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26-beta/SHA256SUMS.txt) next to `D2RMate-1.0.26-beta-x64-Setup.exe`. Open PowerShell in that folder and run the following. If the check fails, download both files again before installing.
+Save [SHA256SUMS.txt](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.1-beta/SHA256SUMS.txt) next to `D2RMate-1.0.26.1-beta-x64-Setup.exe`. Open PowerShell in that folder and run the following. If the check fails, download both files again before installing.
 
 ```powershell
-$file = 'D2RMate-1.0.26-beta-x64-Setup.exe'
+$file = 'D2RMate-1.0.26.1-beta-x64-Setup.exe'
 $actual = (Get-FileHash -LiteralPath $file -Algorithm SHA256 -ErrorAction Stop).Hash
 $expected = (Get-Content -LiteralPath 'SHA256SUMS.txt' -Raw -ErrorAction Stop).Trim()
 if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
@@ -35,7 +35,7 @@ if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
 
 ## Run times and Heralds
 
-This session came to **32 runs and 37 Herald spawns**, seven of them 5★. **Track Heralds** counts spawn notices in chat. Each game starts at 1★. The counter goes by spawn order and checks the name above the health bar when it can. A Herald you leave alive still counts.
+I finished **32 runs with 37 Herald spawns**, including seven at 5★. Turn on **Track Heralds** to pick up the spawn message in chat or the name above the health bar. Both can refer to the same Herald, so they count once. If the rank is unclear, the spawn goes under **Ungraded**. This counts spawns, including Heralds you left alive.
 
 ![Herald distribution, area splits for run 32 and an earlier run under the 8PP filter](docs/assets/herald-stats-en.png)
 
@@ -123,7 +123,7 @@ An independent player project, unaffiliated with Blizzard.
 
 ## 三步上手
 
-1. **安装**　[下载 Windows 安装包](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe) 或用 [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.26-beta/D2RMate-1.0.26-beta-x64-Setup.exe)。需要 Windows 10 / 11 64 位系统和 Microsoft Edge WebView2 运行时。
+1. **安装**　[下载 Windows 安装包](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.1-beta/D2RMate-1.0.26.1-beta-x64-Setup.exe) 或用 [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.26.1-beta/D2RMate-1.0.26.1-beta-x64-Setup.exe)。需要 Windows 10 / 11 64 位系统和 Microsoft Edge WebView2 运行时。
 2. **开始场记**　单开玩家看到双开向导时，选「稍后设置」。在「游戏大厅」点 **开始场记**，照常进游戏。
 3. **查看用时**　右上角没显示地名时，按 `Tab` 打开地图。退房后点 **场景统计**，就能看到刚才这一局。
 
@@ -132,10 +132,10 @@ An independent player project, unaffiliated with Blizzard.
 <details>
 <summary>可选 · 校验安装包 SHA-256</summary>
 
-把 [SHA256SUMS.txt](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26-beta/SHA256SUMS.txt) 和 `D2RMate-1.0.26-beta-x64-Setup.exe` 放在同一文件夹。在这个文件夹打开 PowerShell，运行下面的命令。看到 `SHA-256 OK` 再安装。如果校验失败，请重新下载同一版本的两个文件。
+把 [SHA256SUMS.txt](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.1-beta/SHA256SUMS.txt) 和 `D2RMate-1.0.26.1-beta-x64-Setup.exe` 放在同一文件夹。在这个文件夹打开 PowerShell，运行下面的命令。看到 `SHA-256 OK` 再安装。如果校验失败，请重新下载同一版本的两个文件。
 
 ```powershell
-$file = 'D2RMate-1.0.26-beta-x64-Setup.exe'
+$file = 'D2RMate-1.0.26.1-beta-x64-Setup.exe'
 $actual = (Get-FileHash -LiteralPath $file -Algorithm SHA256 -ErrorAction Stop).Hash
 $expected = (Get-Content -LiteralPath 'SHA256SUMS.txt' -Raw -ErrorAction Stop).Trim()
 if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
@@ -146,7 +146,7 @@ if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
 
 ## 每局用时和使者统计
 
-这轮我刷了 **32 局**，记到 **37 次使者刷新**，其中 **7 次是 5★**。打开「追猎使者」后，场记从聊天播报里数刷新次数，按本局出现的顺序标星，再用血条上的名字校准。刷出来但没打的也算，下一局重新从 1★ 开始。
+图里这 **32 局** 一共刷出了 **37 次使者**，其中 **7 次是 5★**。打开「追猎使者」后，场记会看聊天里的刷新提示，也会认血条上的使者名。两处都看到了，只记一次。没有星号也能记，星级看不清就列为「未分级」。这里统计的是刷新次数，没打的也算。
 
 ![上方是本轮使者分布，下方是第 32 局和筛选 8PP 后的第 10 局](docs/assets/herald-stats.png)
 
