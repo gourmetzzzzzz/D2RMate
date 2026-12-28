@@ -1,5 +1,19 @@
 # 更新记录 · Changelog
 
+## v1.0.26.2-beta
+
+- 使者名字较暗、显示为绿字或金字，或两边带装饰时，场记更容易认出完整血条。星号和 Lv1–Lv5 都能识别，等级不明或互相冲突时计入「未分级」。
+- 支持「使者将刷新在当前位置周边」这类提示。先看到播报、再看到同一只使者的血条，只记一次。
+- 改善小窗口下的地图和难度识别，补上英文牛场名 The Secret Cow Level。右上角有日期、时钟或区域等级时，会分行查找地图名和难度。
+- 在秘法圣殿这类明亮场景，场记会结合血球和技能栏边框判断，减少刷图中途误判为离开游戏的情况。
+
+### English
+
+- Herald names are easier to pick up in dim purple, green or gold, even with symbols around them. Both stars and Lv1–Lv5 count. Missing or conflicting ranks go under Ungraded.
+- Nearby spawn notices now count. Seeing the same Herald’s health bar after the notice still adds just one spawn.
+- Small windows get better area and difficulty detection. The tracker now recognizes The Secret Cow Level and looks past clocks, dates and area levels in the upper right.
+- In bright areas like the Arcane Sanctuary, the tracker checks the life globe and the edges of the skill bar to avoid ending a run early.
+
 ## v1.0.26.1-beta
 
 - 修复原版和常见界面、字体 Mod 下的地图与难度识别。难度行读到一次，本局就会记住。没显示时保留为未知。
