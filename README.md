@@ -1,4 +1,4 @@
-[English](#english) · [简体中文](#简体中文)　｜　**[Download for Windows](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.2-beta/D2RMate-1.0.26.2-beta-x64-Setup.exe)** · [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.26.2-beta/D2RMate-1.0.26.2-beta-x64-Setup.exe) · [v1.0.26.2-beta](https://github.com/gourmetzzzzzz/D2RMate/releases/tag/v1.0.26.2-beta)
+[English](#english) · [简体中文](#简体中文)　｜　**[Download for Windows](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.29.4-beta/D2RMate-1.0.29.4-beta-x64-Setup.exe)** · [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.29.4-beta/D2RMate-1.0.29.4-beta-x64-Setup.exe) · [v1.0.29.4-beta](https://github.com/gourmetzzzzzz/D2RMate/releases/tag/v1.0.29.4-beta)
 
 <p align="center"><img width="360" src="docs/assets/banner.png" alt="D2RMate"></p>
 
@@ -12,7 +12,7 @@ A dozen Andy runs in, I’d start wondering where the time went. Bad Catacombs l
 
 ## Your first run
 
-1. [Download the installer](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.2-beta/D2RMate-1.0.26.2-beta-x64-Setup.exe) and run it. You’ll need 64-bit Windows 10 or 11 and Microsoft Edge WebView2.
+1. [Download the installer](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.29.4-beta/D2RMate-1.0.29.4-beta-x64-Setup.exe) and run it. You’ll need 64-bit Windows 10 or 11 and Microsoft Edge WebView2.
 2. Playing one account? Choose **Set up later** if prompted. On the Dashboard, click **Start counter** and launch D2R as usual.
 3. Press `Tab` if the area name is missing from the top right. Leave the game, then open **Run history**.
 
@@ -21,10 +21,10 @@ A dozen Andy runs in, I’d start wondering where the time went. Bad Catacombs l
 <details>
 <summary>Optional · Verify the installer with SHA-256</summary>
 
-Save [SHA256SUMS.txt](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.2-beta/SHA256SUMS.txt) next to `D2RMate-1.0.26.2-beta-x64-Setup.exe`. Open PowerShell in that folder and run the following. If the check fails, download both files again before installing.
+Save [SHA256SUMS.txt](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.29.4-beta/SHA256SUMS.txt) next to `D2RMate-1.0.29.4-beta-x64-Setup.exe`. Open PowerShell in that folder and run the following. If the check fails, download both files again before installing.
 
 ```powershell
-$file = 'D2RMate-1.0.26.2-beta-x64-Setup.exe'
+$file = 'D2RMate-1.0.29.4-beta-x64-Setup.exe'
 $actual = (Get-FileHash -LiteralPath $file -Algorithm SHA256 -ErrorAction Stop).Hash
 $expected = (Get-Content -LiteralPath 'SHA256SUMS.txt' -Raw -ErrorAction Stop).Trim()
 if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
@@ -64,15 +64,46 @@ In **Run history**, choose a tab before clicking **Save JPG**.
 - **Career** covers one character’s total time and top five areas.
 - **All characters** ranks your roster by runs, excluding the secondary timer.
 
-Reports start anonymous. You can add class and level or your character name. Check before sharing, as the app remembers your choice. **Export CSV** saves the individual runs still on disk. Both exports work with the counter closed.
+In **Export report**, choose run statistics, automatic high rune sightings or manual drops and gear. Drops use the month on the calendar. Select **Hide character names** for extra privacy. Check the preview before sharing. CSV exports include run and drop details.
+
+## Optional TZ and DClone alerts
+
+Open **Advanced → TZ / DC alerts** to add either alert below the counter. Both start off. Choose d2tz.info for Asia, Americas or Europe, or D2-Trade (d2-trade.com.cn) for China. Supply your own access credentials and save. The China service currently accepts existing authorized users but has paused new personal applications.
+
+- **Terror Zones** shows the current area, time left and next rotation. A missing time or area stays pending.
+- **Diablo Clone** checks the region, ladder, hardcore and expansion settings you select. The alert appears at 4/6. If you’ve collapsed the counter, a small red dot pulses instead.
+
+You can hide the run counter and keep the alerts. Stopping the tracker stops background checks. You can still run a connection test in Advanced.
+
+## Keep a high rune log
+
+Open **Advanced → High rune log** and turn on **Log runes 26–33**. This option starts off and works without OBS. Start the counter, check the selected character and keep ground labels visible outside town.
+
+The overlay shows the last three automatic entries. Hold **Ctrl**, click the status dot, then choose **Drop calendar**. Open **Run history → Drop calendar** for a monthly view even when the counter is stopped. Choose **Career** for earlier sessions.
+
+A label that vanishes within roughly 0.2 seconds may be missed. Use **Add drop** to enter a rune from 1 to 33 or a piece of gear. Manual entries are marked and can be edited. They do not affect run totals or trigger OBS.
+
+## Save a highlight with OBS
+
+Ever spotted a Ber and wished you'd recorded the last few seconds? Start the Replay Buffer in OBS, then open **Advanced → OBS replay clips**. Enable the feature, enter the local WebSocket v5 port and password, and apply the settings. **Check connection** just checks. **Test save** writes a real clip.
+
+- The feature starts off. When you enable it, the tracker looks for ground labels from **Vex to Zod** in the field. Keep the game in front and the item labels visible. Opening your inventory or stash pauses the scan. Rune sightings do not go into your career stats.
+- For **5-star Heralds**, turn on Herald tracking and the separate 5-star option. Repeated views of the same event share a clip.
+- OBS controls the length, folder and format. The default five-second delay keeps a little of what happens next. A label that flashes by or is covered can be missed.
+
+## Back up your runs
+
+Open **Settings → Recorder data**. Choose **Back up** to save your heroes, statistics and their drop history. To carry the full history to another PC, use **Restore**. For two copies of the same save, **Merge runs** previews which new runs it can verify. Only recent runs with matching history and reliable timestamps can be merged.
+
+A full restore, merge or data folder change creates a rollback copy. Personal backups include character names and manual notes. Keep them private. A synced stats folder does not sync the separate drop log. Use a full backup and restore to transfer both. Never switch between older builds and builds that support manual entries in the same data folder.
 
 ## Two accounts
 
 I leave my BO Barb in town and track the character doing the farming. Both accounts can share one Windows desktop and a single D2R installation.
 
-**First setup.** Make sure Battle.net can find D2R. On an empty Dashboard, click **Setup**. Select the folder containing `D2R.exe` and `Diablo II Resurrected Launcher.exe`, enter two different Battle.net emails, then click **Save accounts**.
+**First setup.** Make sure Battle.net can find D2R. On an empty Dashboard, click **Setup**. Select the folder containing `D2R.exe` and `Diablo II Resurrected Launcher.exe`, enter two different Battle.net accounts (email or 11-digit mainland China mobile number), then click **Save accounts**.
 
-**Already have an account card?** Enable **Settings → Window Tags → Same-desktop launch** and save. Under **Accounts → Add Battle.net account**, enter the second email and choose the same folder. Use **Note Only** to label the windows “Main” and “Alt”.
+**Already have an account card?** Enable **Settings → Window Tags → Same-desktop launch** and save. Under **Accounts → Add Battle.net account**, enter the second account and choose the same folder. Use **Note Only** to label the windows “Main” and “Alt”.
 
 ![Same-desktop launch enabled with automatic window names set to Note Only](docs/assets/settings-privacy-en.png)
 
@@ -97,7 +128,7 @@ If a game is running, cancel and save first. **Auto-Clean & Continue** can close
 - **Exit.** The close button in the top-right corner sends the app to the system tray by default. Right-click the tray icon and select **Quit D2RMate** to save and close both apps.
 - **Wrong count?** If you ran 8 games and saw 7 or 9, tell me the time, window size and whether you took a portal or remade the game. [GitHub Issues](https://github.com/gourmetzzzzzz/D2RMate/issues) · [Gitee Issues for mainland China](https://gitee.com/gourmetZ/D2RMate/issues)
 
-**Run history → Export diagnostics** saves a local archive while the counter is running. It redacts known paths and email addresses. Check the image crops for names or chat before attaching it.
+**Run history → Export diagnostics** saves a local archive while the counter is running. It redacts known paths, mobile numbers and email addresses. Check the image crops for names or chat before attaching it.
 
 The counter uses visible game text and Windows connection status. It reads no game memory, injects no DLLs and installs no global hooks. Your records stay local. The launcher doesn’t broadcast inputs or play your character. I can’t guarantee account safety. [Privacy and safety](PRIVACY_AND_SAFETY.md)
 
@@ -123,7 +154,7 @@ An independent player project, unaffiliated with Blizzard.
 
 ## 三步上手
 
-1. **安装**　[下载 Windows 安装包](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.2-beta/D2RMate-1.0.26.2-beta-x64-Setup.exe) 或用 [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.26.2-beta/D2RMate-1.0.26.2-beta-x64-Setup.exe)。需要 Windows 10 / 11 64 位系统和 Microsoft Edge WebView2 运行时。
+1. **安装**　[下载 Windows 安装包](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.29.4-beta/D2RMate-1.0.29.4-beta-x64-Setup.exe) 或用 [中国大陆镜像下载](https://gitee.com/gourmetZ/D2RMate/releases/download/v1.0.29.4-beta/D2RMate-1.0.29.4-beta-x64-Setup.exe)。需要 Windows 10 / 11 64 位系统和 Microsoft Edge WebView2 运行时。
 2. **开始场记**　单开玩家看到双开向导时，选「稍后设置」。在「游戏大厅」点 **开始场记**，照常进游戏。
 3. **查看用时**　右上角没显示地名时，按 `Tab` 打开地图。退房后点 **场景统计**，就能看到刚才这一局。
 
@@ -132,10 +163,10 @@ An independent player project, unaffiliated with Blizzard.
 <details>
 <summary>可选 · 校验安装包 SHA-256</summary>
 
-把 [SHA256SUMS.txt](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.26.2-beta/SHA256SUMS.txt) 和 `D2RMate-1.0.26.2-beta-x64-Setup.exe` 放在同一文件夹。在这个文件夹打开 PowerShell，运行下面的命令。看到 `SHA-256 OK` 再安装。如果校验失败，请重新下载同一版本的两个文件。
+把 [SHA256SUMS.txt](https://github.com/gourmetzzzzzz/D2RMate/releases/download/v1.0.29.4-beta/SHA256SUMS.txt) 和 `D2RMate-1.0.29.4-beta-x64-Setup.exe` 放在同一文件夹。在这个文件夹打开 PowerShell，运行下面的命令。看到 `SHA-256 OK` 再安装。如果校验失败，请重新下载同一版本的两个文件。
 
 ```powershell
-$file = 'D2RMate-1.0.26.2-beta-x64-Setup.exe'
+$file = 'D2RMate-1.0.29.4-beta-x64-Setup.exe'
 $actual = (Get-FileHash -LiteralPath $file -Algorithm SHA256 -ErrorAction Stop).Hash
 $expected = (Get-Content -LiteralPath 'SHA256SUMS.txt' -Raw -ErrorAction Stop).Trim()
 if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
@@ -178,7 +209,38 @@ if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
 - **角色生涯** 看这个角色的累计用时和最常刷的 5 张图。
 - **全部角色** 看所有角色的总数和出战排行，副号单独计时的部分不算在内。
 
-战报默认匿名，也可以只显示职业等级，或带上角色名。软件会记住上次的选择，发群前看一眼。想自己做表格就点 **导出 CSV 明细**，保存本机还留着的逐局记录。场记关了也能导出。
+点**导出战报**，分别勾选基础刷图统计、高号符文出货和手动补记与装备出货。掉落按日历当前月份筛选。分享前可以勾选**隐藏角色名**并检查预览。**导出 CSV 明细**可以保留逐局记录和掉落明细。
+
+## 看下一轮恐怖地带，等地表暗黑
+
+在**高级功能 → TZ / DC 提醒**中，国际服选 d2tz.info，国服选大菠萝游戏服务（d2-trade.com.cn）。填入对应平台的个人访问凭据，勾选想看的提醒并保存。两项默认关闭。国服暂未开放个人申请，已有合法授权的玩家可以使用。
+
+- **恐怖地带**显示当前区域、剩余时间和下一轮区域。平台还没给出时段时会显示「待更新」。
+- **地表暗黑**只看你选定的区服、赛季、模式和资料片。进度达到 4/6 时，面板下方才会出现提示。收起面板后，小圆点右上角会有红点闪动。
+
+只想看提醒，可以隐藏刷图计数，计时和记录会继续。停止场记后，只有在高级功能页手动测试连接才会查询。
+
+## 只想记高符，不录视频
+
+打开 **高级功能 → 高号符文记录**，开启 **自动记录 26#–33#**。这项默认关闭，不用装 OBS。启动场记，确认角色，在野外显示地面物品名称即可。
+
+悬浮窗用一行显示最近三条自动记录。按住 **Ctrl** 点击状态圆点，在快捷栏点 **出货日历**。主界面 **场景统计 → 出货日历** 还能按本轮、角色生涯或全部角色查看，停掉场记也能查。重置本轮后，切到角色生涯可查看之前的记录。
+
+约 0.2 秒内瞬拾偶有漏记。点 **＋ 补记** 可补上 1–33 号符文，也能填装备名称、分类和备注。补记会标明来源，支持编辑和删除，不触发 OBS，也不改变生涯统计。
+
+## 用 OBS 留下掉落瞬间
+
+刚看到地上的贝，又想回头看看是哪只怪掉的？先在 OBS 里启动回放缓存，再打开 **高级功能 → OBS 自动高光切片**，开启后填好本机 WebSocket v5 端口和密码，点「应用设置」。**检测连接**只查状态，**测试保存回放**会真的保存一段视频。
+
+- 高光默认关闭。开启后默认勾选 **26#–33# 符文**。场记只在野外查看地面标签，打开背包或仓库时暂停。符文不计入生涯统计。
+- 也想保存 **5★ 使者**时，先开启「追猎使者」，再单独勾选这一项。同一次出现只触发一次。
+- 默认等 5 秒再保存，方便把捡起符文的画面也留下。视频长度、目录和格式由 OBS 决定。请让游戏窗口保持在前台，地面文字一闪而过或被挡住时可能漏掉。
+
+## 备份与换电脑
+
+在**系统设置 → 场记数据**里点**备份**，保存角色、统计和对应的掉落记录。换电脑时用**整档恢复**。如果两台电脑从同一份存档开始记录，用**合并明细**先看能补上几局。只有近期保留了明细、时间和角色都能核实的对局才会合入。
+
+恢复、合并或换目录前会自动保留回滚副本。个人备份含角色名和补记内容，请妥善保管。同步统计目录不会同步单独保存的掉落记录，换电脑请用个人备份和整档恢复。**旧版与含补记新版不要交替写同一数据目录**。
 
 ## 双开设置
 
@@ -188,8 +250,8 @@ if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
 
 先在官方战网里确认能找到 D2R，再回到 D2RMate。
 
-- **还没加过账号**　打开「游戏大厅 → 双开向导」，选战网已定位的游戏文件夹。里面应有 `D2R.exe` 和 `Diablo II Resurrected Launcher.exe`。填入主、副号两个不同的战网邮箱，点 **保存两个账号**。
-- **已经有账号卡片**　在「系统设置 → 窗口标签」打开 **同桌面免登录双开** 并保存。进入「账号管理 → 添加战网账号」，填另一个战网邮箱，选同一份游戏目录，备注写「副号」再保存。
+- **还没加过账号**　打开「游戏大厅 → 双开向导」，选战网已定位的游戏文件夹。里面应有 `D2R.exe` 和 `Diablo II Resurrected Launcher.exe`。分别填写主号和副号的战网账号（邮箱或中国大陆 11 位手机号），点 **保存两个账号**。
+- **已经有账号卡片**　在「系统设置 → 窗口标签」打开 **同桌面免登录双开** 并保存。进入「账号管理 → 添加战网账号」，填另一个战网账号，选同一份游戏目录，备注写「副号」再保存。
 
 打开下图中的「自动命名游戏窗口」，再选一种命名方式。我用 **仅显示备注**，切窗口时就能直接看到「主号」和「副号」。
 
@@ -225,7 +287,7 @@ if ($expected -ine "$actual  $file") { throw 'SHA-256 mismatch' }
 
 如果你刷了 **8 局**，场记却显示 **7 局或 9 局**，请到 [Gitee](https://gitee.com/gourmetZ/D2RMate/issues) 或 [GitHub](https://github.com/gourmetzzzzzz/D2RMate/issues) 告诉我。写上大概几点、游戏窗口多大，再说说当时是回城补药，还是退房后马上重开。
 
-场记运行时，可以在「场景统计」点 **导出识别诊断包**。文件只保存在本机，其中的已知路径和邮箱已遮去。上传前请再检查小截图里有没有角色名或聊天内容。
+场记运行时，可以在「场景统计」点 **导出识别诊断包**。文件只保存在本机，其中的已知路径、手机号和邮箱已遮去。上传前请再检查小截图里有没有角色名或聊天内容。
 
 ## 请我喝杯咖啡
 

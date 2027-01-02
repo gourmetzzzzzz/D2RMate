@@ -1,5 +1,95 @@
 # 更新记录 · Changelog
 
+## v1.0.29.4-beta
+
+- 在「高级功能」中分别管理高号符文记录、OBS 自动高光切片、TZ / DC 提醒和场次与识别进阶。各模块沿用原设置，新用户按需开启。
+- 在「场景统计 → 出货日历」查看本轮、角色生涯及全部角色的掉落。重置本轮只清空悬浮窗的近期显示，先前的记录仍可在生涯中查看。
+- 同屏两颗同号高符可以分别记录，OBS 冷却只限制保存回放。改善火光、蓝底选中和背包已满时的判断。
+- 点「＋ 补记」添加 1–33 号符文、装备与备注。补记单独标识，不触发 OBS，也不改变生涯统计。
+- JPG 战报可以分别选择刷图统计、自动高符、手动补记与装备，并隐藏角色名。CSV 支持掉落明细，个人备份可随整档恢复相应角色的掉落。
+
+**注意**　自动记录依赖连续可见的地面标签。约 0.2 秒内瞬拾偶有漏记，遇到这种情况请到出货日历手动补记。旧版与含补记新版不要交替写同一数据目录。升级前请备份，回退时将旧版数据与新版记录分开保存。
+
+### English
+
+- Manage the high rune log, OBS replay clips, TZ and DClone alerts, and advanced tracking options in **Advanced**.
+- Browse this session, one hero’s career or all characters in **Run history → Drop calendar**. Resetting a session clears recent runes on the overlay and keeps earlier entries in the calendar.
+- Two identical high runes can be logged separately. The OBS cooldown limits replay saves only. Detection handles fire effects, blue highlights and full inventories more reliably.
+- **Add drop** lets you enter runes 1–33 and gear, with an optional note. Manual entries are marked separately. They leave career stats unchanged and never trigger a replay.
+- Choose which sections to show in a JPG report, hide character names or export details as CSV. Personal backups include drop history for the characters being backed up.
+
+A ground label that disappears within roughly 0.2 seconds may be missed. Add it manually in the calendar. Back up before upgrading. Keep separate data folders for older builds and builds that support manual entries.
+
+## v1.0.29.3-beta
+
+- 悬浮窗的快捷菜单新增了「出货日历」。选中日期，就能查看当前角色当天见到的高号符文。开启掉落记录后，最近三条共用一行，新增记录时面板高度保持不变。
+- 改善了地面符文标签在火光、蓝色选中效果和相邻物品旁的识别。打开背包或仓库查看符文、符文之语时，会暂停检测。
+- 修复了部分英文角色名中大写 J 被误读，导致选角时一直显示「待确认」的问题。
+
+### English
+
+- Open the drop calendar from the overlay’s quick menu and pick a day to see which high runes your character spotted. The last three sightings share one row, so the panel stays the same height as you find more.
+- Improved rune detection around flames, blue highlights and nearby items. Detection pauses when your inventory or stash is open to avoid counting runes in tooltips.
+- Fixed a misread capital J that could leave character selection stuck waiting for confirmation.
+
+## v1.0.29.2-beta
+
+- 新增独立的高号符文记录。开启后，场记会按角色保存野外看到的 26#–33# 符文，不需要 OBS。悬浮窗列出最近三条，在「场景统计」里可查看、删除或清空当前角色的记录。
+- 补充了中英文和编号混排的地面标签识别。想留视频的话，可以在设置里查看 OBS 安装和回放缓存指引。
+
+### English
+
+- Keep a per-character log of high runes you spot in the field, from Vex to Zod. No OBS required. The overlay shows your last three sightings. Review them in Run history and delete one entry or clear the selected character’s list.
+- The counter can read more labels that mix names and numbers. If you want clips too, Settings now walks you through installing OBS and enabling the Replay Buffer.
+
+## v1.0.29.1-beta
+
+- 添加、编辑账号或首次设置双开时，可以使用邮箱或中国大陆 11 位手机号。手机号请直接填数字，不加区号。
+- 启动前会核对完整账号与安装目录。战网只显示部分号码或无法确认时，请在官方客户端手动确认。账号卡片、序列和游戏窗口标题默认隐藏完整账号。
+
+### English
+
+- Use an email address or an 11-digit mainland China mobile number when adding, editing or setting up two Battle.net accounts. Enter the number without a country code.
+- D2RMate checks the full account and game folder before pressing Play. If the launcher only reports a masked ID or the checks fail, confirm in Battle.net. Account cards, presets and window titles mask account details by default.
+
+## v1.0.29-beta
+
+- 新增「系统设置 → 高光切片（OBS）」。默认关闭。先在本机 OBS 启动回放缓存，点「检测连接」确认就绪。
+- 开启后默认识别野外地面上的 26#–33# 符文。整理背包或仓库时暂停检测，符文不写入生涯记录。想留住 5★ 使者的片段，需另行勾选并开启「追猎使者」。
+- 默认延迟 5 秒，重复触发冷却 15 秒。视频目录、长度和格式沿用 OBS 设置。看不清的标签可能漏记。「测试保存回放」会实际保存文件。
+
+### English
+
+- **Settings → OBS highlights** is off by default. Start the Replay Buffer in OBS on this PC, then use **Check connection**.
+- With highlights enabled, visible ground labels from Vex through Zod can trigger a save. Scanning pauses while the inventory or stash is open. Runes stay out of career stats. For 5-star encounters, enable Herald tracking and the separate 5-star option.
+- The default delay is 5 seconds with a 15-second cooldown for repeats. OBS keeps your folder, format and replay length. Brief or obscured labels can be missed. **Test save** writes a clip.
+
+## v1.0.28-beta
+
+- 新增可选的恐怖地带和地表暗黑提醒。到「系统设置 → 刷图提醒」选择平台，填写自己的访问凭据后单独开启。两项默认关闭。
+- 恐怖地带按平台提供的实际时段倒计时，缺少下一轮信息时会显示「待更新」。地表暗黑只提醒你选中的区服和模式，达到 4/6 才展开。折叠时看圆点右上角的小红点即可。
+- 隐藏刷图计数仍会照常记录。停止场记后，只有手动测试连接才会查询。国际服数据由 d2tz.info 提供，国服数据由大菠萝游戏服务提供。国服暂未开放个人申请，需要已有的合法授权。
+
+### English
+
+- **Settings → Farming alerts** brings Terror Zones and Diablo Clone progress to the existing overlay. Both are off by default. Choose a provider and supply your own access credentials to use them.
+- Check the current TZ, the time left and the next rotation. Missing times show as pending. DClone appears at 4/6 for the exact region and mode you pick. When the panel is collapsed, look for a pulsing red dot.
+- Hiding the run counter keeps the timer running. Stopping the tracker stops polling. You can still test the connection manually. Global data comes from d2tz.info and China data from D2-Trade. New personal access for China is currently unavailable. Existing authorized users can connect.
+
+## v1.0.27-beta
+
+- 修复了选角后进入公开大厅，偶尔读不到名牌就丢失角色归属的问题。回到选角页换人时仍会重新核对。
+- 在「系统设置 → 场记数据」里可备份、整档恢复、合并近期对局或更换统计目录。合并只接收来自共同存档、时间和归属可核实的新局。冲突、缺少依据和仅有汇总的数据会跳过。
+- 开启闲置分轮后，满 4 小时没有有效刷图，下一局另起一轮。生涯、头衔和近期明细保留。
+- 增加可选的权限不一致提醒和自定义 OCR 词典。词典缺失或损坏时继续使用内置词条。
+
+### English
+
+- If the public lobby briefly hides your nameplate, the counter keeps the hero you selected. Returning to character select still triggers a fresh check.
+- Open **Settings → Recorder data** to back up, restore, merge runs or change the save folder. Merging only adds verifiable new runs from a shared save history. Conflicts, incomplete records and totals without individual runs are skipped.
+- With idle rounds enabled, your next game starts a fresh round after four hours without farming. Your career, titles and recent runs stay intact.
+- Optional settings warn about mismatched Windows privileges and let you extend OCR vocabulary. The built-in words remain available if the file goes missing or fails validation.
+
 ## v1.0.26.2-beta
 
 - 使者名字较暗、显示为绿字或金字，或两边带装饰时，场记更容易认出完整血条。星号和 Lv1–Lv5 都能识别，等级不明或互相冲突时计入「未分级」。
